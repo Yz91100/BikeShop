@@ -32,7 +32,6 @@ export default {
   },
   methods: {
     submitForm() {
-      // Here you would typically handle the form submission, e.g., send the data to an API
       this.submitted = true;
       this.name = '';
       this.email = '';

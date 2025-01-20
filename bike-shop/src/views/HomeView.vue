@@ -1,9 +1,11 @@
 <template>
-  <div class="home">
-    <h1>Welcome to Our Bike Shop!</h1>
-    <p>Explore our collection of bikes and accessories.</p>
-    <router-link to="/catalog" class="btn">View Catalog</router-link>
-  </div>
+  <section class="hero">
+    <div class="container hero-content">
+      <h2 class="hero-title">Welcome to our Bike Shop!</h2>
+      <p class="hero-subtitle">Explore our collection of bikes and accessories.</p>
+      <router-link class="button" to="/catalog">View Catalog</router-link>
+    </div>
+  </section>
 </template>
 
 <script>
@@ -13,16 +15,24 @@ export default {
 </script>
 
 <style scoped>
-.home {
+.hero {
+  background-color: #f3f4f6;
+  padding: 4rem 0;
   text-align: center;
-  margin-top: 50px;
 }
 
-.btn {
-  padding: 10px 20px;
-  background-color: #42b983;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
+.hero-title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-content {
+  max-width: 600px;
+  margin: 0 auto;
 }
 </style>

@@ -35,7 +35,7 @@ export default {
       this.$store.commit('removeFromCart', item.id)
     },
      addToCart(product) {
-      this.$store.commit('addToCart', product)  // Change from dispatch to commit
+      this.$store.commit('addToCart', product)  
     }
   }
 }

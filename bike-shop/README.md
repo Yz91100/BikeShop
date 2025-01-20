@@ -67,7 +67,9 @@ npm run dev
 
 Visit `http://localhost:3000` in your browser to view the application.
 
-## Contributing
+## Contributors
 
-Contributions are welcome! Please open an issue or submit a pull request for any enhancements or bug fixes.
-
+```bash
+Younes TADILI
+Mohammad ALSAYYED AHMAD
+```

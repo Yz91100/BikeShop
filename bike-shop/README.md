@@ -69,6 +69,7 @@ Visit `http://localhost:3000` in your browser to view the application.
 
 ## Contributors
 
+```bash
 Younes TADILI
 Mohammad ALSAYYED AHMAD
-
+```
